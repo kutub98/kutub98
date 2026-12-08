@@ -140,8 +140,8 @@ const kutub = {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kutub98&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a3e635&icon_color=a3e635&text_color=c9d1d9&rank_icon=github" height="165"/>
-<img src="https://streak-stats.demolab.com?user=kutub98&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakNum=ffffff&currStreakLabel=a3e635&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=kutub98&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a3e635&icon_color=a3e635&text_color=c9d1d9&rank_icon=github" height="140"/>
+<img src="https://streak-stats.demolab.com?user=kutub98&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakNum=ffffff&currStreakLabel=a3e635&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" height="140"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=kutub98&bg_color=0d1117&color=c9d1d9&line=a3e635&point=ffffff&area=true&area_color=a3e635&hide_border=true&radius=10&custom_title=Contributions%20this%20year" width="100%"/>
 
@@ -161,8 +161,8 @@ I'm open to **remote full-time roles** and **freelance projects** worldwide.
 <br/>
 
 <a href="mailto:kutubuddin98710@gmail.com"><img src="https://img.shields.io/badge/📧%20Email%20me-a3e635?style=for-the-badge&labelColor=a3e635&color=a3e635&logoColor=0d1117"/></a>
-<a href="https://www.linkedin.com/in/kutubu/"><img src="https://img.shields.io/badge/💼%20LinkedIn-0d1117?style=for-the-badge"/></a>
-<a href="https://jmkutub.vercel.app"><img src="https://img.shields.io/badge/🌐%20Portfolio-0d1117?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/kutubu/"><img src="https://img.shields.io/badge/💼%20LinkedIn-1a2e05?style=for-the-badge"/></a>
+<a href="https://jmkutub.vercel.app"><img src="https://img.shields.io/badge/🌐%20Portfolio-1a2e05?style=for-the-badge"/></a>
 
 <br/><br/>
 
