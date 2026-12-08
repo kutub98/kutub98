@@ -1,195 +1,171 @@
+<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed,6366f1,4f46e5&height=240&section=header&text=Kutub%20Uddin&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Full%20Stack%20Developer&descSize=20&descAlignY=62&descColor=c4b5fd&descAlign=50"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2e05,100:a3e635&height=230&section=header&text=Kutub%20Uddin&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=I%20build%20ERP%20%C2%B7%20POS%20%C2%B7%20E-commerce%20%C2%B7%20SaaS&descSize=19&descAlignY=60&descColor=d9f99d&animation=fadeIn" width="100%"/>
 
-</div>
+<a href="https://jmkutub.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A3E635&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+Laravel+%26+Next.js;Business+software+that+runs+real+shops;ERP+%C2%B7+POS+%C2%B7+Inventory+%C2%B7+Multivendor;Open+to+remote+work+%26+projects+worldwide+%F0%9F%8C%8D" alt="Typing intro"/>
+</a>
 
-<div align="center">
+<br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=PHP+%7C+Laravel+%7C+React+%7C+Next.js+%7C+MERN+Stack;3%2B+Years+of+Experience+%7C+50%2B+Projects+Delivered;Open+to+Remote+%26+Freelance+Opportunities;Building+Scalable%2C+Production-Ready+Web+Apps" alt="Typing SVG"/>
+<a href="https://jmkutub.vercel.app"><img src="https://img.shields.io/badge/Portfolio-jmkutub.vercel.app-a3e635?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=a3e635"/></a>
+<a href="https://www.linkedin.com/in/kutubu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-a3e635?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=a3e635"/></a>
+<a href="mailto:kutubuddin98710@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-a3e635?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=a3e635"/></a>
+<a href="https://wa.me/8801601188696"><img src="https://img.shields.io/badge/WhatsApp-Chat-a3e635?style=for-the-badge&labelColor=0d1117&logo=whatsapp&logoColor=a3e635"/></a>
 
-<br/>
-
-[![Portfolio](https://img.shields.io/badge/-🌐%20Portfolio-7c3aed?style=for-the-badge&logoColor=white)](https://jmkutub.vercel.app)&nbsp;
-[![Resume](https://img.shields.io/badge/-📄%20Resume-6d28d9?style=for-the-badge&logoColor=white)](https://jmkutub.vercel.app/resume.pdf)&nbsp;
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-4338ca?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kutubu/)&nbsp;
-[![Gmail](https://img.shields.io/badge/-Gmail-5b21b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kutubuddin98710@gmail.com)&nbsp;
-[![GitHub](https://img.shields.io/badge/-GitHub-3730a3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kutub98)
-
-<br/>
-
-![](https://komarev.com/ghpvc/?username=kutub98&color=7c3aed&style=flat-square&label=Profile+Views)
+<img src="https://komarev.com/ghpvc/?username=kutub98&color=a3e635&style=flat-square&label=profile+views" alt="profile views"/>
 
 </div>
 
 <br/>
 
----
+<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
 
-<br/>
+<table>
+<tr>
+<td width="58%" valign="top">
 
-<img align="right" width="160" src="https://avatars.githubusercontent.com/u/108364104?v=4" style="border-radius:50%; border: 3px solid #7c3aed; margin-left: 20px"/>
+### 👋 Hi, I'm Kutub
 
-### 👋 &nbsp; Hello, I'm Kutub Uddin
+A **full-stack developer from Chattogram, Bangladesh** who builds the software that businesses run on every day: shop **POS**, multi-branch **ERP & inventory**, **multivendor e-commerce**, **HRM SaaS** and **CRM** systems.
 
-**Full Stack Developer** based in Bangladesh 🇧🇩, specializing in PHP Laravel and the MERN stack. I build clean, scalable web applications that solve real problems — from REST APIs to production-ready SaaS products.
+I care about the boring things that make software trustworthy: correct stock, clean roles & permissions, fast dashboards, and reports an owner can rely on.
+
+- 🏢 Project Manager & Developer at **GM IT**, Chattogram
+- 🧩 Laravel 11 · Next.js · React · Node.js · React Native
+- 🔌 Payment gateways, SMS, couriers, Zoho & third-party APIs
+- 🌍 **Available for remote roles & freelance projects** (GMT+6)
+
+</td>
+<td width="42%" valign="top">
 
 ```ts
 const kutub = {
-  role       : "Full Stack Developer",
-  location   : "Bangladesh 🇧🇩",
-  experience : "3+ years  |  50+ projects",
-  stack      : ["PHP", "Laravel", "React", "Next.js", "Node.js", "MongoDB"],
-  available  : "Remote  ·  Freelance  ·  Contract  ✅",
-  portfolio  : "https://jmkutub.vercel.app",
+  location: "Chattogram, BD 🇧🇩",
+  backend:  ["Laravel", "Node.js"],
+  frontend: ["Next.js", "React", "TS"],
+  mobile:   ["React Native", "Expo"],
+  data:     ["MySQL", "PostgreSQL",
+             "MongoDB", "Prisma"],
+  ships:    ["ERP", "POS", "SaaS",
+             "E-commerce", "CRM"],
+  hireable: true,
 };
 ```
 
-<br clear="right"/>
+</td>
+</tr>
+</table>
 
-<br/>
+<!-- ═══════════════════════════  WHAT I BUILD  ═══════════════════════════ -->
 
----
+<h3 align="center">🧱 What I Build</h3>
 
-<br/>
+<table align="center">
+<tr>
+<td align="center" width="33%">
+<h3>🏪</h3>
+<b>ERP & Inventory</b><br/>
+<sub>Multi-branch stock, transfers, purchase, accounts & daily reports</sub>
+</td>
+<td align="center" width="33%">
+<h3>🧾</h3>
+<b>POS Systems</b><br/>
+<sub>Retail, mobile-shop & restaurant POS with KOT, billing and IMEI tracking</sub>
+</td>
+<td align="center" width="33%">
+<h3>🛒</h3>
+<b>E-commerce</b><br/>
+<sub>Multivendor marketplaces, admin dashboards with RBAC, payments & couriers</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>👥</h3>
+<b>SaaS Platforms</b><br/>
+<sub>HRM, LMS, legal case management and booking apps</sub>
+</td>
+<td align="center">
+<h3>💬</h3>
+<b>Real-time & CRM</b><br/>
+<sub>Socket.IO chat, omnichannel inbox, notifications</sub>
+</td>
+<td align="center">
+<h3>🔌</h3>
+<b>APIs & Integrations</b><br/>
+<sub>REST APIs, payment gateways, SMS, Zoho, VPS deploys</sub>
+</td>
+</tr>
+</table>
 
-<div align="center">
+<!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
 
-### ⚡ &nbsp; Stats at a Glance
-
-<br/>
-
-| 🗓️ Years Exp | 📦 Projects | 💬 Languages | 🌍 Availability |
-|:---:|:---:|:---:|:---:|
-| **3+** | **50+** | **4+** | **Remote / Freelance** |
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<div align="center">
-
-### 🛠️ &nbsp; Tech Stack
-
-<br/>
-
-![PHP](https://img.shields.io/badge/PHP-4c1d95?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-7c3aed?style=for-the-badge&logo=laravel&logoColor=white)
-![React](https://img.shields.io/badge/React-4338ca?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-3730a3?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-4f46e5?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-5b21b6?style=for-the-badge&logo=javascript&logoColor=yellow)
-![Node.js](https://img.shields.io/badge/Node.js-6d28d9?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4c1d95?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-3730a3?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4338ca?style=for-the-badge&logo=mysql&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-4f46e5?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-5b21b6?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-6d28d9?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-4c1d95?style=for-the-badge&logo=vercel&logoColor=white)
-
-<br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,php,laravel,nodejs,express,mongodb,mysql,tailwind,git,docker,vercel,vscode,postman&perline=9&theme=dark"/>
-
-</div>
-
-<br/>
-
----
-
-<br/>
+<h3 align="center">🚀 Live Projects</h3>
 
 <div align="center">
 
-### 📊 &nbsp; GitHub Stats
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=kutub98&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&title_color=a78bfa&icon_color=7c3aed&text_color=c4b5fd&bg_color=0d0d1a" height="170"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=kutub98&theme=tokyonight&hide_border=true&background=0d0d1a&ring=7c3aed&fire=a78bfa&currStreakLabel=c4b5fd&sideLabels=c4b5fd&dates=6b7280" height="170"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kutub98&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa&text_color=c4b5fd&bg_color=0d0d1a&langs_count=8" height="150"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kutub98&bg_color=0d0d1a&color=c4b5fd&line=7c3aed&point=a78bfa&area_color=4c1d95&area=true&hide_border=true&radius=8"/>
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-<div align="center">
-
-### 🏆 &nbsp; Trophies
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=kutub98&theme=tokyonight&no-frame=true&margin-w=8&row=1&column=7&title_color=a78bfa"/>
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
-### 🚀 &nbsp; Featured Projects
-
-<br/>
-
-| &nbsp; | Project | Stack | Link |
+| | Project | What it is | Live |
 |:---:|---|---|:---:|
-| 🏢 | **SaaS CRM Platform** | Laravel · React · MySQL · REST API | [→ Live](https://jmkutub.vercel.app/projects/saas-crm-platform) |
-| 🛒 | **E-Commerce Marketplace** | Next.js · Node.js · MongoDB | [→ Live](https://jmkutub.vercel.app/projects/ecommerce-marketplace) |
-| 🏥 | **Hospital Management System** | Laravel · MySQL · React | [→ Live](https://jmkutub.vercel.app/projects/hospital-management-system) |
+| 🛍️ | **SolvioBD** | B2B2C marketplace with built-in shop ERP / POS | [solviobd.com ↗](https://solviobd.com) |
+| 👕 | **Royal Mart** | Clothing shop ERP + POS | [visit ↗](https://royalmart.gmit.tech) |
+| 📱 | **Arwaa Tech** | Realme showroom ERP + POS with daily SMS/email reports | [visit ↗](https://ayesha.gmit.tech) |
+| 📱 | **NS Mobile** | Vivo showroom ERP + POS | [visit ↗](https://nsmobile.gmit.tech) |
+| 🍽️ | **GRABO** | Restaurant POS: order to bill in one tap | [visit ↗](https://grabo-pos.vercel.app) |
+| 💬 | **Kian360** | Omnichannel CRM (Node.js · Socket.IO · MongoDB) | [kian360.com ↗](https://www.kian360.com) |
 
-<div align="center">
-
-See all 50+ projects → **[jmkutub.vercel.app/#projects](https://jmkutub.vercel.app/#projects)**
+<a href="https://jmkutub.vercel.app/#projects"><img src="https://img.shields.io/badge/See%20all%20projects%20%26%20case%20studies-%E2%86%92-a3e635?style=for-the-badge&labelColor=0d1117"/></a>
 
 </div>
 
 <br/>
 
----
+<!-- ═══════════════════════════  TECH  ═══════════════════════════ -->
 
-<br/>
+<h3 align="center">🛠️ Tech Stack</h3>
 
 <div align="center">
 
-### 💼 &nbsp; Hire Me
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,nextjs,react,ts,js,tailwind&theme=dark&perline=9"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,redis,docker,nginx,linux,git&theme=dark&perline=9"/>
+
+</div>
 
 <br/>
 
-*Available for **freelance**, **remote**, and **contract** work.*
+<!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
+
+<h3 align="center">📈 GitHub Activity</h3>
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=kutub98&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a3e635&icon_color=a3e635&text_color=c9d1d9&rank_icon=github" height="165"/>
+<img src="https://streak-stats.demolab.com?user=kutub98&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakNum=ffffff&currStreakLabel=a3e635&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" height="165"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kutub98&bg_color=0d1117&color=c9d1d9&line=a3e635&point=ffffff&area=true&area_color=a3e635&hide_border=true&radius=10&custom_title=Contributions%20this%20year" width="100%"/>
+
+</div>
+
 <br/>
-*I build fast, scalable, production-ready applications.*
+
+<!-- ═══════════════════════════  CTA  ═══════════════════════════ -->
+
+<div align="center">
+
+### 🤝 Let's build something that runs your business
+
+Need an **ERP, POS, e-commerce platform or a custom web app**?<br/>
+I'm open to **remote full-time roles** and **freelance projects** worldwide.
+
+<br/>
+
+<a href="mailto:kutubuddin98710@gmail.com"><img src="https://img.shields.io/badge/📧%20Email%20me-a3e635?style=for-the-badge&labelColor=a3e635&color=a3e635&logoColor=0d1117"/></a>
+<a href="https://www.linkedin.com/in/kutubu/"><img src="https://img.shields.io/badge/💼%20LinkedIn-0d1117?style=for-the-badge"/></a>
+<a href="https://jmkutub.vercel.app"><img src="https://img.shields.io/badge/🌐%20Portfolio-0d1117?style=for-the-badge"/></a>
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/-🌐%20Visit%20Portfolio-7c3aed?style=for-the-badge)](https://jmkutub.vercel.app)&nbsp;&nbsp;
-[![Resume](https://img.shields.io/badge/-📄%20Download%20Resume-6d28d9?style=for-the-badge)](https://jmkutub.vercel.app/resume.pdf)&nbsp;&nbsp;
-[![Email](https://img.shields.io/badge/-📧%20Email%20Me-4c1d95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kutubuddin98710@gmail.com)
-
-<br/><br/>
-
-> *"Code is the bridge between imagination and creation — and I'm here to build bridges."*
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4c1d95,6d28d9,7c3aed&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a3e635,50:1a2e05,100:0d1117&height=110&section=footer" width="100%"/>
 
 </div>
