@@ -1,171 +1,105 @@
-<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
+<!-- Profile README · kutub98 · all graphics live in /assets, no third-party render services -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a2e05,100:a3e635&height=230&section=header&text=Kutub%20Uddin&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=I%20build%20ERP%20%C2%B7%20POS%20%C2%B7%20E-commerce%20%C2%B7%20SaaS&descSize=19&descAlignY=60&descColor=d9f99d&animation=fadeIn" width="100%"/>
-
-<a href="https://jmkutub.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=A3E635&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%E2%80%94+Laravel+%26+Next.js;Business+software+that+runs+real+shops;ERP+%C2%B7+POS+%C2%B7+Inventory+%C2%B7+Multivendor;Open+to+remote+work+%26+projects+worldwide+%F0%9F%8C%8D" alt="Typing intro"/>
-</a>
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/banner.svg" width="100%" alt="Kutub Uddin, Full-Stack Developer. I build the software businesses run on: ERP, POS, e-commerce and SaaS."/>
 
 <br/><br/>
 
-<a href="https://jmkutub.vercel.app"><img src="https://img.shields.io/badge/Portfolio-jmkutub.vercel.app-a3e635?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=a3e635"/></a>
-<a href="https://www.linkedin.com/in/kutubu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-a3e635?style=for-the-badge&labelColor=0d1117&logo=linkedin&logoColor=a3e635"/></a>
-<a href="mailto:kutubuddin98710@gmail.com"><img src="https://img.shields.io/badge/Email-Hire%20me-a3e635?style=for-the-badge&labelColor=0d1117&logo=gmail&logoColor=a3e635"/></a>
-<a href="https://wa.me/8801601188696"><img src="https://img.shields.io/badge/WhatsApp-Chat-a3e635?style=for-the-badge&labelColor=0d1117&logo=whatsapp&logoColor=a3e635"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=kutub98&color=a3e635&style=flat-square&label=profile+views" alt="profile views"/>
+<a href="https://github.com/kutub98/kutub98/raw/main/Kutub-Uddin-Resume.pdf"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-resume.svg" height="46" alt="Download résumé"/></a>&nbsp;
+<a href="https://jmkutub.vercel.app"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-portfolio.svg" height="46" alt="Portfolio"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/kutubu/"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:kutubuddin98710@gmail.com"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-email.svg" height="46" alt="Email"/></a>&nbsp;
+<a href="https://wa.me/8801601188696"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-whatsapp.svg" height="46" alt="WhatsApp"/></a>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════════  ABOUT  ═══════════════════════════ -->
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/h-about.svg" width="100%" alt="Who I am"/>
 
 <table>
 <tr>
-<td width="58%" valign="top">
+<td width="64%" valign="top">
 
-### 👋 Hi, I'm Kutub
+I'm a full-stack developer in **Chattogram, Bangladesh**, and most of what I build ends up running a real business: the till at a mobile showroom, the stock count at a clothing store, the order screen in a restaurant kitchen.
 
-A **full-stack developer from Chattogram, Bangladesh** who builds the software that businesses run on every day: shop **POS**, multi-branch **ERP & inventory**, **multivendor e-commerce**, **HRM SaaS** and **CRM** systems.
+I studied business before I wrote production code, so I start with how the shop works — who sells, who restocks, what the owner needs to see at closing — and then make sure the software keeps that picture correct.
 
-I care about the boring things that make software trustworthy: correct stock, clean roles & permissions, fast dashboards, and reports an owner can rely on.
-
-- 🏢 Project Manager & Developer at **GM IT**, Chattogram
-- 🧩 Laravel 11 · Next.js · React · Node.js · React Native
-- 🔌 Payment gateways, SMS, couriers, Zoho & third-party APIs
-- 🌍 **Available for remote roles & freelance projects** (GMT+6)
+**Now** &nbsp; Full-Stack Developer &amp; Project Manager at **GM IT**, building ERP/POS systems, marketplaces and LMS platforms.<br/>
+**Before** &nbsp; DataPollex (LMS) · Pakapepe.com (e-commerce, remote)<br/>
+**Stack** &nbsp; Laravel 11 · Next.js · React · Node.js · React Native<br/>
+**Open to** &nbsp; Remote roles and freelance projects, worldwide (GMT+6)
 
 </td>
-<td width="42%" valign="top">
+<td width="36%" align="center" valign="top">
 
-```ts
-const kutub = {
-  location: "Chattogram, BD 🇧🇩",
-  backend:  ["Laravel", "Node.js"],
-  frontend: ["Next.js", "React", "TS"],
-  mobile:   ["React Native", "Expo"],
-  data:     ["MySQL", "PostgreSQL",
-             "MongoDB", "Prisma"],
-  ships:    ["ERP", "POS", "SaaS",
-             "E-commerce", "CRM"],
-  hireable: true,
-};
-```
+<a href="https://github.com/kutub98/kutub98/raw/main/Kutub-Uddin-Resume.pdf"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/resume-preview.png" width="230" alt="Résumé preview"/></a>
+
+<sub>One-page résumé · PDF</sub><br/>
+<a href="https://github.com/kutub98/kutub98/raw/main/Kutub-Uddin-Resume.pdf"><b>Download&nbsp;↓</b></a> &nbsp;·&nbsp; <a href="https://github.com/kutub98/kutub98/blob/main/Kutub-Uddin-Resume.pdf">View</a>
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════════════════════  WHAT I BUILD  ═══════════════════════════ -->
-
-<h3 align="center">🧱 What I Build</h3>
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-<h3>🏪</h3>
-<b>ERP & Inventory</b><br/>
-<sub>Multi-branch stock, transfers, purchase, accounts & daily reports</sub>
-</td>
-<td align="center" width="33%">
-<h3>🧾</h3>
-<b>POS Systems</b><br/>
-<sub>Retail, mobile-shop & restaurant POS with KOT, billing and IMEI tracking</sub>
-</td>
-<td align="center" width="33%">
-<h3>🛒</h3>
-<b>E-commerce</b><br/>
-<sub>Multivendor marketplaces, admin dashboards with RBAC, payments & couriers</sub>
-</td>
-</tr>
-<tr>
-<td align="center">
-<h3>👥</h3>
-<b>SaaS Platforms</b><br/>
-<sub>HRM, LMS, legal case management and booking apps</sub>
-</td>
-<td align="center">
-<h3>💬</h3>
-<b>Real-time & CRM</b><br/>
-<sub>Socket.IO chat, omnichannel inbox, notifications</sub>
-</td>
-<td align="center">
-<h3>🔌</h3>
-<b>APIs & Integrations</b><br/>
-<sub>REST APIs, payment gateways, SMS, Zoho, VPS deploys</sub>
-</td>
-</tr>
-</table>
-
-<!-- ═══════════════════════════  PROJECTS  ═══════════════════════════ -->
-
-<h3 align="center">🚀 Live Projects</h3>
-
-<div align="center">
-
-| | Project | What it is | Live |
-|:---:|---|---|:---:|
-| 🛍️ | **SolvioBD** | B2B2C marketplace with built-in shop ERP / POS | [solviobd.com ↗](https://solviobd.com) |
-| 👕 | **Royal Mart** | Clothing shop ERP + POS | [visit ↗](https://royalmart.gmit.tech) |
-| 📱 | **Arwaa Tech** | Realme showroom ERP + POS with daily SMS/email reports | [visit ↗](https://ayesha.gmit.tech) |
-| 📱 | **NS Mobile** | Vivo showroom ERP + POS | [visit ↗](https://nsmobile.gmit.tech) |
-| 🍽️ | **GRABO** | Restaurant POS: order to bill in one tap | [visit ↗](https://grabo-pos.vercel.app) |
-| 💬 | **Kian360** | Omnichannel CRM (Node.js · Socket.IO · MongoDB) | [kian360.com ↗](https://www.kian360.com) |
-
-<a href="https://jmkutub.vercel.app/#projects"><img src="https://img.shields.io/badge/See%20all%20projects%20%26%20case%20studies-%E2%86%92-a3e635?style=for-the-badge&labelColor=0d1117"/></a>
-
-</div>
-
 <br/>
 
-<!-- ═══════════════════════════  TECH  ═══════════════════════════ -->
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/h-build.svg" width="100%" alt="What I build"/>
 
-<h3 align="center">🛠️ Tech Stack</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,nextjs,react,ts,js,tailwind&theme=dark&perline=9"/>
-<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,prisma,redis,docker,nginx,linux,git&theme=dark&perline=9"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════  STATS  ═══════════════════════════ -->
-
-<h3 align="center">📈 GitHub Activity</h3>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kutub98&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=a3e635&icon_color=a3e635&text_color=c9d1d9&rank_icon=github" height="140"/>
-<img src="https://streak-stats.demolab.com?user=kutub98&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakNum=ffffff&currStreakLabel=a3e635&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e&stroke=30363d" height="140"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kutub98&bg_color=0d1117&color=c9d1d9&line=a3e635&point=ffffff&area=true&area_color=a3e635&hide_border=true&radius=10&custom_title=Contributions%20this%20year" width="100%"/>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════  CTA  ═══════════════════════════ -->
-
-<div align="center">
-
-### 🤝 Let's build something that runs your business
-
-Need an **ERP, POS, e-commerce platform or a custom web app**?<br/>
-I'm open to **remote full-time roles** and **freelance projects** worldwide.
-
-<br/>
-
-<a href="mailto:kutubuddin98710@gmail.com"><img src="https://img.shields.io/badge/📧%20Email%20me-a3e635?style=for-the-badge&labelColor=a3e635&color=a3e635&logoColor=0d1117"/></a>
-<a href="https://www.linkedin.com/in/kutubu/"><img src="https://img.shields.io/badge/💼%20LinkedIn-1a2e05?style=for-the-badge"/></a>
-<a href="https://jmkutub.vercel.app"><img src="https://img.shields.io/badge/🌐%20Portfolio-1a2e05?style=for-the-badge"/></a>
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/services.svg" width="100%" alt="ERP and inventory · Point of sale · E-commerce · SaaS platforms · Real-time apps · Integrations"/>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a3e635,50:1a2e05,100:0d1117&height=110&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/h-work.svg" width="100%" alt="Live projects"/>
+
+| Project | What it does | Built with | |
+|---|---|---|:---:|
+| **SolvioBD** | Bangla-first multivendor marketplace with seller ERP, courier booking and online payments | Laravel · Next.js · MySQL | [Live&nbsp;↗](https://solviobd.com) |
+| **Kian360** | Omnichannel CRM: WhatsApp, Messenger, Instagram and TikTok in one inbox | Node.js · Socket.IO · MongoDB | [Live&nbsp;↗](https://www.kian360.com) |
+| **GRABO** | Restaurant POS: order sources, staff, stock, expenses, live sales | Next.js · Node.js · MongoDB | [Live&nbsp;↗](https://grabo-pos.vercel.app) |
+| **Royal Mart** | Clothing store ERP + POS with daily SMS and email reports | Laravel · MySQL · Tailwind | [Live&nbsp;↗](https://royalmart.gmit.tech) |
+| **Arwaa Tech** | Realme showroom ERP + POS with IMEI-level stock | Laravel · MySQL · Tailwind | [Live&nbsp;↗](https://ayesha.gmit.tech) |
+| **NS Mobile** | Vivo showroom ERP + POS: stock, sales, purchases, accounts | Laravel · MySQL · Tailwind | [Live&nbsp;↗](https://nsmobile.gmit.tech) |
+
+<p align="right"><sub>More case studies at <a href="https://jmkutub.vercel.app/#projects">jmkutub.vercel.app</a> →</sub></p>
+
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/h-stack.svg" width="100%" alt="Tools I ship with"/>
+
+<div align="center">
+<br/>
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,nextjs,react,ts,tailwind,mysql,postgres,mongodb,prisma,redis,docker,nginx,linux,git&theme=dark&perline=17" width="92%" alt="PHP, Laravel, Node.js, Express, Next.js, React, TypeScript, Tailwind, MySQL, PostgreSQL, MongoDB, Prisma, Redis, Docker, Nginx, Linux, Git"/>
+<br/><br/>
+</div>
+
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/h-activity.svg" width="100%" alt="On GitHub"/>
+
+<div align="center">
+<br/>
+<img src="https://streak-stats.demolab.com?user=kutub98&hide_border=true&background=0d1117&ring=a3e635&fire=a3e635&currStreakNum=f0f6fc&currStreakLabel=a3e635&sideNums=f0f6fc&sideLabels=8b949e&dates=6e7681&stroke=30363d" width="62%" alt="GitHub contribution streak"/>
+<br/>
+<sub>Most client work lives in private repositories.</sub>
+<br/><br/>
+</div>
+
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/h-contact.svg" width="100%" alt="Let's work together"/>
+
+<div align="center">
+<br/>
+
+Need an **ERP, POS, online store or a custom web app**, or a developer for your team?<br/>
+Send a short note about what you're building and I'll reply with next steps.
+
+<br/>
+
+<a href="mailto:kutubuddin98710@gmail.com"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-email-cta.svg" height="46" alt="Start a project"/></a>&nbsp;
+<a href="https://www.linkedin.com/in/kutubu/"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>&nbsp;
+<a href="https://github.com/kutub98/kutub98/raw/main/Kutub-Uddin-Resume.pdf"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-resume-alt.svg" height="46" alt="Download résumé"/></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/footer.svg" width="100%" alt=""/>
+
+<img src="https://komarev.com/ghpvc/?username=kutub98&color=a3e635&style=flat-square&label=profile+views" alt="Profile views"/>
 
 </div>
