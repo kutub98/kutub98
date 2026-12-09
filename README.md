@@ -10,6 +10,7 @@
 <a href="https://jmkutub.vercel.app"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-portfolio.svg" height="46" alt="Portfolio"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/kutubu/"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-linkedin.svg" height="46" alt="LinkedIn"/></a>&nbsp;
 <a href="mailto:kutubuddin98710@gmail.com"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-email.svg" height="46" alt="Email"/></a>&nbsp;
+<a href="https://dev.to/kutub98"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-devto.svg" height="46" alt="Articles on DEV"/></a>&nbsp;
 <a href="https://wa.me/8801601188696"><img src="https://raw.githubusercontent.com/kutub98/kutub98/main/assets/btn-whatsapp.svg" height="46" alt="WhatsApp"/></a>
 
 </div>
@@ -26,6 +27,7 @@ I'm a full-stack developer in **Chattogram, Bangladesh**, and most of what I bui
 
 I studied business before I wrote production code, so I start with how the shop works — who sells, who restocks, what the owner needs to see at closing — and then make sure the software keeps that picture correct.
 
+**Experience** &nbsp; 3+ years building production web apps<br/>
 **Now** &nbsp; Full-Stack Developer &amp; Project Manager at **GM IT**, building ERP/POS systems, marketplaces and LMS platforms.<br/>
 **Before** &nbsp; DataPollex (LMS) · Pakapepe.com (e-commerce, remote)<br/>
 **Stack** &nbsp; Laravel 11 · Next.js · React · Node.js · React Native<br/>
